@@ -27,6 +27,8 @@ Free lesson এই সিদ্ধান্ত নেওয়ার চাপ ক�
 
 মাওয়া একাডেমির free class structure-এ cooking ও baking দুটো দিকই দেখা যায়। Red Velvet Muffin বা Brazilian Cloud Cake বেছে নিলে baking-এর basic অনুশীলন হয়। Rose Jamun Sweet বেছে নিলে মিষ্টির texture ও syrup নিয়ে কাজ করা যায়।
 
+মাওয়া একাডেমির course, app এবং business-oriented learning path একসঙ্গে বুঝতে [বাংলাদেশে online cooking ও baking class-এর সম্পূর্ণ গাইড](https://www.genzfrontir.com/business/mawah-academy-online-cooking-baking-classes-bangladesh/) পড়তে পারেন। Free lesson-এ baking ভালো লাগলে পরের ধাপে [অনলাইন বেকিং ও কেক কোর্সের গাইড](https://www.genzfrontir.com/business/online-baking-cake-course-bangladesh-mawah-academy/) দেখে beginner থেকে premium class বেছে নেওয়া সহজ হবে।
+
 ## মাওয়া একাডেমির ফ্রি ক্লাসে কীভাবে যুক্ত হবেন
 
 প্রথমে [মাওয়া একাডেমির free classes page](https://mawahacademy.com/en/free-classes) খুলে full free class ও free demo class আলাদা করে দেখুন। যেই class-টি পছন্দ হবে, সেটির course details খুলে level, lesson count এবং certificate আছে কি না দেখুন।

@@ -51,6 +51,8 @@ Recorded video lesson হলে শিক্ষার্থী নিজের �
 
 মাওয়া একাডেমির course platform-এ mobile, tablet বা computer-এ lesson দেখার এবং progress সংরক্ষণের কথা বলা হয়েছে। [Google Play app](https://play.google.com/store/apps/details?id=com.mawahacademy.app) listing-এ lesson-by-lesson video, saved progress এবং class material download-এর উল্লেখ আছে।
 
+মাওয়া একাডেমির অন্য category, free class এবং app-based শেখার পদ্ধতি একসঙ্গে দেখতে [online cooking ও baking class-এর মূল গাইড](https://www.genzfrontir.com/business/mawah-academy-online-cooking-baking-classes-bangladesh/) পড়তে পারেন। যদি রান্নার skill-কে ঘরে তৈরি খাবারের business-এ ব্যবহার করতে চান, তাহলে [ফ্রোজেন ফুড ব্যবসা শেখার গাইড](https://www.genzfrontir.com/business/frozen-food-business-course-bangladesh-mawah-academy/) থেকে costing ও packaging-এর প্রাথমিক ধারণা নেওয়া যাবে।
+
 ## ঈদ বা অনুষ্ঠানের আগে কীভাবে practice করবেন
 
 অনুষ্ঠানের দিন প্রথমবার বড় batch তৈরি না করে আগে ছোট batch বানান। Rice কতক্ষণ ভিজিয়েছেন, মাংস কতক্ষণ marinate করেছেন, কোন heat-এ রান্না করেছেন—এসব লিখে রাখুন। এতে দ্বিতীয়বার adjustment করা সহজ হয়।

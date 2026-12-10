@@ -59,6 +59,8 @@ Course কেনার আগে platform-এর lesson style দেখার �
 
 এটি বিশেষভাবে তাঁদের জন্য কার্যকর, যাঁরা online baking class আগে কখনও করেননি। Free lesson দেখে বোঝা যায় ভিডিওতে ingredient ও technique যথেষ্ট পরিষ্কারভাবে দেখানো হয়েছে কি না। এরপর paid course বেছে নেওয়ার সময় ভুল হওয়ার সম্ভাবনা কমে।
 
+যাঁরা baking-এর পাশাপাশি cooking, sweets, biryani বা food business-এর অন্য পথও দেখতে চান, তাঁরা [মাওয়া একাডেমির online cooking ও baking class-এর মূল গাইড](https://www.genzfrontir.com/business/mawah-academy-online-cooking-baking-classes-bangladesh/) পড়তে পারেন। একেবারে নতুন হলে [ফ্রি online cooking class-এর গাইড](https://www.genzfrontir.com/business/free-online-cooking-class-bangladesh-mawah-academy/) থেকে platform-এর lesson style আগে দেখে নেওয়া যায়।
+
 ## Home baking business শুরু করতে হলে recipe-এর বাইরে কী শিখবেন
 
 শুধু সুস্বাদু cake বানানো home baking business-এর জন্য যথেষ্ট নয়। প্রতিটি cake-এর ingredient cost, packaging, electricity, delivery এবং নিজের সময়ের হিসাব করতে হবে। একই recipe-র প্রতিটি batch যেন একই মানে তৈরি হয়, সেজন্য standard measurement দরকার।

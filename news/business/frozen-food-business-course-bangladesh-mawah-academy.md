@@ -63,6 +63,8 @@ Google Play-এ থাকা [MAWAH Academy app](https://play.google.com/store/a
 
 Cost জানা থাকলে product-এর selling price অন্ধভাবে নির্ধারণ করতে হয় না। তবে বাজারে price গ্রহণযোগ্য কি না, সেটিও আলাদা করে যাচাই করতে হবে।
 
+ফ্রোজেন food business-এর আগে cooking skill ও online learning format বুঝতে [মাওয়া একাডেমির online cooking ও baking class-এর মূল গাইড](https://www.genzfrontir.com/business/mawah-academy-online-cooking-baking-classes-bangladesh/) দেখা যেতে পারে। একেবারে শুরুতে platform পরীক্ষা করতে চাইলে [ফ্রি online cooking class-এর গাইড](https://www.genzfrontir.com/business/free-online-cooking-class-bangladesh-mawah-academy/) থেকে free lesson ও demo class সম্পর্কে জানা যাবে।
+
 ## ঘরে frozen food business শুরু করার practical steps
 
 প্রথমে দুই বা তিনটি product বেছে নিন। অনেক item একসঙ্গে চালু করলে ingredient, packaging ও quality control কঠিন হয়। ছোট test batch বানিয়ে family বা trusted customers-এর feedback নিন। Product কতদিন ভালো থাকে, cooking instruction পরিষ্কার কি না এবং pack size উপযুক্ত কি না—এসব note করুন।

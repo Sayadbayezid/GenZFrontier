@@ -19,6 +19,8 @@ breaking: false
 
 এই উদ্যোগের বিশেষ দিক হলো এটি শুধু একটি রেসিপি প্ল্যাটফর্ম নয়। মাওয়া একাডেমির ক্লাস তালিকায় রান্না ও বেকিংয়ের পাশাপাশি মিষ্টি, ডেজার্ট, ফাস্টফুড এবং frozen food business-এর মতো ব্যবহারিক বিষয়ও রাখা হয়েছে। ফলে একজন শিক্ষার্থী নিজের পরিবারের জন্য রান্না শেখার পাশাপাশি ঘরে তৈরি খাবার বিক্রির প্রস্তুতিও নিতে পারেন।
 
+এই বিষয়গুলো নিয়ে আলাদা করে পড়তে চাইলে [ফ্রি অনলাইন কুকিং ক্লাসের গাইড](https://www.genzfrontir.com/business/free-online-cooking-class-bangladesh-mawah-academy/), [অনলাইন বেকিং ও কেক কোর্সের গাইড](https://www.genzfrontir.com/business/online-baking-cake-course-bangladesh-mawah-academy/), [বিরিয়ানি ও তেহারি শেখার গাইড](https://www.genzfrontir.com/business/biryani-tehari-cooking-class-bangladesh-mawah-academy/) এবং [ফ্রোজেন ফুড ব্যবসা শেখার গাইড](https://www.genzfrontir.com/business/frozen-food-business-course-bangladesh-mawah-academy/) দেখা যেতে পারে।
+
 > **সম্পাদকীয় নোট:** এই প্রতিবেদনটি মাওয়া একাডেমির অফিসিয়াল ওয়েবসাইট, কোর্স পেজ, ফ্রি-ক্লাস পেজ এবং Google Play listing-এ প্রকাশিত তথ্যের ভিত্তিতে তৈরি। কোর্সের মূল্য, অফার, ক্লাসের সংখ্যা এবং কনটেন্ট সময়ের সঙ্গে পরিবর্তিত হতে পারে। ভর্তি হওয়ার আগে সংশ্লিষ্ট কোর্স পেজে সর্বশেষ তথ্য দেখা উচিত।
 
 ## অনলাইন কুকিং ক্লাস বাংলাদেশে কেন জনপ্রিয় হচ্ছে
